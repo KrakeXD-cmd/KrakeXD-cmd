@@ -117,10 +117,10 @@ A Minecraft Survival Economy server focused on custom features, an active econom
 ## 🌐 Connect with me
 
 <p align="center">
-  <a href="https://github.com/KrakeXD">
+  <a href="https://github.com/KrakeXD-cmd">
     <img src="https://img.shields.io/badge/GITHUB-18181b?style=for-the-badge&logo=github&logoColor=white">
   </a>
-  <a href="https://twitch.tv/KrakeXD">
+  <a href="https://twitch.tv/krakexd_">
     <img src="https://img.shields.io/badge/TWITCH-18181b?style=for-the-badge&logo=twitch&logoColor=9146ff">
   </a>
   <a href="https://krakesmp.net">
