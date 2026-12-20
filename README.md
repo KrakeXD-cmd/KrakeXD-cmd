@@ -108,9 +108,7 @@ A Minecraft Survival Economy server focused on custom features, an active econom
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KrakeXD&theme=github-compact&hide_border=true&color=22c55e&line=22c55e&point=ffffff" width="100%">
-</p>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KrakeXD-cmd&theme=github-compact&hide_border=true&color=22c55e&line=22c55e&point=ffffff)
 
 ---
 
